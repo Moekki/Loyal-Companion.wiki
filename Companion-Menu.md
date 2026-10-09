@@ -28,7 +28,7 @@ Open it with **Menu** in the overview or by sneaking and right-clicking your com
 
 ### Inventory
 
-<img src="images/screens/inventory.png" width="420" alt="Inventory tab">
+<img src="images/screens/inventory.png" width="640" alt="Inventory tab">
 
 The companion inventory works like any chest: drag, shift-click, number keys. See [Inventory and Equipment](Inventory-and-Equipment). **Take all** moves everything into your inventory, **Collect items** switches item pickup on and off.
 

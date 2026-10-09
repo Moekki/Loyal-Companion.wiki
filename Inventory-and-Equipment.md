@@ -2,7 +2,7 @@
 
 Open the inventory with **V**, the Inventory tab of the [companion menu](Companion-Menu), or the slot icons on the Overview tab.
 
-<img src="images/screens/inventory.png" width="420" alt="Companion inventory">
+<img src="images/screens/inventory.png" width="640" alt="Companion inventory">
 
 It works like a chest: drag items, shift-click, use the number keys. Every item keeps all its data – enchantments, names, durability, contents.
 
