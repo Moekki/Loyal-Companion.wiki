@@ -1,6 +1,6 @@
 # Items
 
-All items of Loyal Companions. Values are the defaults; the server owner can change drop chances in the [Configuration](Configuration).
+All items of Loyal Companions. Values are the defaults; the server owner can change drop chances in the [Configuration](Configuration). In creative mode every item is in the **Loyal Companions** tab.
 
 ## Tools
 
@@ -11,7 +11,7 @@ All items of Loyal Companions. Values are the defaults; the server owner can cha
 | <img src="images/items/companion_release_token.png" width="32" height="32" alt="Companion Release Token" title="Companion Release Token"> | **Companion Release Token** | Use it on your companion to release it for good. Also needed to release a companion from the archive. | [Crafted](Recipes#companion-release-token) |
 | <img src="images/items/companion_totem.png" width="32" height="32" alt="Companion Totem" title="Companion Totem"> | **Companion Totem** | Holds a whole companion. You get one when a companion falls, or when you pack a companion at the shrine. | When a companion falls; [Companion Shrine](Injuries-and-Revival#packing-a-companion) |
 | <img src="images/items/companion_heart.png" width="32" height="32" alt="Companion Heart" title="Companion Heart"> | **Companion Heart** | Needed to revive a fallen companion at the shrine. | Iron Golems (40 % chance) |
-| <img src="images/items/companion_shrine.png" width="32" height="32" alt="Companion Shrine" title="Companion Shrine"> | **Companion Shrine** | Revives fallen companions and packs companions into totems. | [Crafted](Recipes#companion-shrine) |
+| <img src="images/items/companion_shrine.png" width="32" height="32" alt="Companion Shrine" title="Companion Shrine"> | **Companion Shrine** | Revives fallen companions and packs companions into totems. Two blocks tall. | [Crafted](Recipes#companion-shrine) |
 
 ## Bandages
 
@@ -35,15 +35,24 @@ Each candy gives free skill points. A companion can receive at most 100 candy po
 
 ## Gear
 
-Goes into the Gear slot of the [companion inventory](Inventory-and-Equipment). Each tier is crafted from the one before.
+Goes into the Gear slot of the [companion inventory](Inventory-and-Equipment). Each tier is crafted from the one before. Vanilla animals wear their gear [visibly](Inventory-and-Equipment#visible-armor).
 
-| | Item | Armor | Max health | Attack speed | How to get it |
-|---|---|---|---|---|---|
-| <img src="images/items/companion_leather_harness.png" width="32" height="32" alt="Companion Leather Harness" title="Companion Leather Harness"> | **Companion Leather Harness** | +1 | +2 | – | [Crafted](Recipes#companion-leather-harness) |
-| <img src="images/items/companion_iron_plating.png" width="32" height="32" alt="Companion Iron Plating" title="Companion Iron Plating"> | **Companion Iron Plating** | +3 | +5 | – | [Crafted](Recipes#companion-iron-plating) |
-| <img src="images/items/companion_gold_plating.png" width="32" height="32" alt="Companion Gold Plating" title="Companion Gold Plating"> | **Companion Gold Plating** | +2 | +3 | +8 % | [Crafted](Recipes#companion-gold-plating) |
-| <img src="images/items/companion_diamond_plating.png" width="32" height="32" alt="Companion Diamond Plating" title="Companion Diamond Plating"> | **Companion Diamond Plating** | +5 | +10 | – | [Crafted](Recipes#companion-diamond-plating) |
-| <img src="images/items/companion_netherite_plating.png" width="32" height="32" alt="Companion Netherite Plating" title="Companion Netherite Plating"> | **Companion Netherite Plating** | +7 | +15 | +5 % | [Crafted](Recipes#companion-netherite-plating) |
+| | Item | Armor | Max health | Attack speed | Knockback resistance | Special | How to get it |
+|---|---|---|---|---|---|---|---|
+| <img src="images/items/companion_leather_harness.png" width="32" height="32" alt="Companion Leather Harness" title="Companion Leather Harness"> | **Companion Leather Harness** | +1 | +2 | – | – | – | [Crafted](Recipes#companion-leather-harness) |
+| <img src="images/items/companion_iron_plating.png" width="32" height="32" alt="Companion Iron Plating" title="Companion Iron Plating"> | **Companion Iron Plating** | +3 | +5 | – | – | – | [Crafted](Recipes#companion-iron-plating) |
+| <img src="images/items/companion_gold_plating.png" width="32" height="32" alt="Companion Gold Plating" title="Companion Gold Plating"> | **Companion Gold Plating** | +2 | +3 | +8 % | – | – | [Crafted](Recipes#companion-gold-plating) |
+| <img src="images/items/companion_diamond_plating.png" width="32" height="32" alt="Companion Diamond Plating" title="Companion Diamond Plating"> | **Companion Diamond Plating** | +5 | +10 | – | – | – | [Crafted](Recipes#companion-diamond-plating) |
+| <img src="images/items/companion_netherite_plating.png" width="32" height="32" alt="Companion Netherite Plating" title="Companion Netherite Plating"> | **Companion Netherite Plating** | +7 | +15 | +5 % | – | – | [Crafted](Recipes#companion-netherite-plating) |
+| <img src="images/items/companion_shulker_plating.png" width="32" height="32" alt="Companion Shulker Plating" title="Companion Shulker Plating"> | **Companion Shulker Plating** | +6 | +10 | – | 60 % | Half damage from projectiles, no levitation | [Crafted](Recipes#companion-shulker-plating) |
+| <img src="images/items/companion_echo_plating.png" width="32" height="32" alt="Companion Echo Plating" title="Companion Echo Plating"> | **Companion Echo Plating** | +6 | +12 | – | 20 % | Reflects 20% of melee damage, sees through darkness and blindness | [Crafted](Recipes#companion-echo-plating) |
+| <img src="images/items/companion_dragon_scale_plating.png" width="32" height="32" alt="Companion Dragon Scale Plating" title="Companion Dragon Scale Plating"> | **Companion Dragon Scale Plating** | +9 | +20 | +5 % | 40 % | Immune to fire and lava | [Crafted](Recipes#companion-dragon-scale-plating) |
+
+## Materials
+
+| | Item | Used for | How to get it |
+|---|---|---|---|
+| <img src="images/items/dragon_scale.png" width="32" height="32" alt="Dragon Scale" title="Dragon Scale"> | **Dragon Scale** | [Companion Dragon Scale Plating](Recipes#companion-dragon-scale-plating) | The Ender Dragon (4 each time) |
 
 ## Amulets
 

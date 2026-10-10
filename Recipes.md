@@ -146,6 +146,42 @@ Gives 1× Companion Diamond Plating.
 
 Gives 1× Companion Netherite Plating.
 
+## Companion Shulker Plating
+
+<img src="images/items/companion_shulker_plating.png" width="48" height="48" alt="Companion Shulker Plating" title="Companion Shulker Plating">
+
+| | | |
+|---|---|---|
+|   | <img src="images/items/minecraft/shulker_shell.png" width="32" height="32" alt="Shulker Shell" title="Shulker Shell"> |   |
+| <img src="images/items/minecraft/shulker_shell.png" width="32" height="32" alt="Shulker Shell" title="Shulker Shell"> | <img src="images/items/companion_iron_plating.png" width="32" height="32" alt="Companion Iron Plating" title="Companion Iron Plating"> | <img src="images/items/minecraft/shulker_shell.png" width="32" height="32" alt="Shulker Shell" title="Shulker Shell"> |
+|   | <img src="images/items/minecraft/shulker_shell.png" width="32" height="32" alt="Shulker Shell" title="Shulker Shell"> |   |
+
+Gives 1× Companion Shulker Plating.
+
+## Companion Echo Plating
+
+<img src="images/items/companion_echo_plating.png" width="48" height="48" alt="Companion Echo Plating" title="Companion Echo Plating">
+
+| | | |
+|---|---|---|
+|   | <img src="images/items/minecraft/echo_shard.png" width="32" height="32" alt="Echo Shard" title="Echo Shard"> |   |
+| <img src="images/items/minecraft/echo_shard.png" width="32" height="32" alt="Echo Shard" title="Echo Shard"> | <img src="images/items/companion_diamond_plating.png" width="32" height="32" alt="Companion Diamond Plating" title="Companion Diamond Plating"> | <img src="images/items/minecraft/echo_shard.png" width="32" height="32" alt="Echo Shard" title="Echo Shard"> |
+|   | <img src="images/items/minecraft/echo_shard.png" width="32" height="32" alt="Echo Shard" title="Echo Shard"> |   |
+
+Gives 1× Companion Echo Plating.
+
+## Companion Dragon Scale Plating
+
+<img src="images/items/companion_dragon_scale_plating.png" width="48" height="48" alt="Companion Dragon Scale Plating" title="Companion Dragon Scale Plating">
+
+| | | |
+|---|---|---|
+|   | <img src="images/items/dragon_scale.png" width="32" height="32" alt="Dragon Scale" title="Dragon Scale"> |   |
+| <img src="images/items/dragon_scale.png" width="32" height="32" alt="Dragon Scale" title="Dragon Scale"> | <img src="images/items/companion_netherite_plating.png" width="32" height="32" alt="Companion Netherite Plating" title="Companion Netherite Plating"> | <img src="images/items/dragon_scale.png" width="32" height="32" alt="Dragon Scale" title="Dragon Scale"> |
+|   | <img src="images/items/dragon_scale.png" width="32" height="32" alt="Dragon Scale" title="Dragon Scale"> |   |
+
+Gives 1× Companion Dragon Scale Plating.
+
 ## Companion Amulet
 
 <img src="images/items/companion_amulet.png" width="48" height="48" alt="Companion Amulet" title="Companion Amulet">

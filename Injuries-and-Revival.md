@@ -40,17 +40,21 @@ Use a bandage on your companion, or right-click the air to use it on your select
 
 <img src="images/items/companion_shrine.png" width="48" alt="Companion Shrine">
 
-Craft it from gold, diamonds, a Capture Charm and smooth stone ([recipe](Recipes#companion-shrine)) and right-click it.
+Craft it from gold, diamonds, a Capture Charm and smooth stone ([recipe](Recipes#companion-shrine)) and right-click it. The shrine is **two blocks tall**, so it needs a free block above it.
 
-<img src="images/screens/shrine.png" width="420" alt="Companion Shrine">
+<img src="images/screens/shrine-world.png" width="480" alt="Companion Shrine with a totem and a heart">
+
+What lies in the shrine floats above its pedestals: the totem on one side, the heart on the other. During the ritual both rise and spin faster. The empty slots of the shrine show faint pictures of the item that belongs there.
+
+<img src="images/screens/shrine.png" width="420" alt="Companion Shrine menu">
 
 ### Reviving a fallen companion
 
 1. Put the **Companion Totem** into the left slot.
 2. Put a **Companion Heart** into the right slot. Iron Golems drop them (40 % chance).
-3. Press **Begin ritual**. After five seconds your companion stands on the shrine again with half its health.
+3. Press **Begin ritual**. After five seconds your companion stands in front of the shrine again with half its health.
 
-It takes a free team slot. If your team is full or too many companions are out, it goes into a stored slot or the archive instead. The shrine cannot be broken while a ritual is running, and its contents are saved with the world and drop when it is broken.
+It takes a free team slot. If your team is full or too many companions are out, it goes into a stored slot or the archive instead. The shrine cannot be broken while a ritual is running and cannot be moved by pistons. Its contents are saved with the world; when you break it (top or bottom half) it drops itself and everything in it.
 
 ### Packing a companion
 

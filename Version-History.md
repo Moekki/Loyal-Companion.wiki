@@ -30,10 +30,18 @@ The biggest update so far. Made for Minecraft 26.3 on Fabric first; the other ve
 - Pack a companion into a Companion Totem at the shrine to keep it in a chest or give it away.
 - New commands: `points`, `bind`, `list`, `recall`.
 - Recipes for the Companion Amulet and Companion Gem.
+- Three new [gear tiers](Inventory-and-Equipment#gear-tiers) with special effects: Shulker Plating, Echo Plating and Dragon Scale Plating. The Ender Dragon drops Dragon Scales.
+- [Visible armor](Inventory-and-Equipment#visible-armor) on 30 vanilla animals, with its own pieces for every tier and many animals.
+- New Companion Shrine: two blocks tall, a new model in the style of the menus, the totem and heart float above it, and revived companions appear in front of it.
+- Own creative tab with every item.
+- Messages of the mod are shown inside the menus, where the chat is hidden.
+- Every config setting is explained in the config files.
+- New command: `showcase`.
 
 **Fixes**
 - Items in the companion inventory kept only their type and count; now every enchantment, name, durability and content is kept.
 - Items placed in a Companion Shrine were lost on a restart or when the shrine was broken; the shrine now saves and drops its contents.
+- A broken Companion Shrine dropped nothing; it drops itself now.
 - Stored companions now keep their exact appearance, saddle and armor and data from other mods.
 - Companions could be duplicated when an old copy of a chunk loaded again; stale copies are removed now.
 - Released companions dropped nothing; now they drop everything they carried.

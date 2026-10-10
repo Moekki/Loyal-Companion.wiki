@@ -36,6 +36,14 @@ No. Stored, archived and packed companions keep their whole inventory, including
 
 They are personal client settings now (`config/loyalcompanions-client.json`). Set them once under **HUD & Theme**; they then apply on every server.
 
+## Why does my companion not show its armor?
+
+Visible armor is drawn on vanilla animals only. Companions from other mods get all the stats and effects of their gear, just without the look. See [Visible armor](Inventory-and-Equipment#visible-armor).
+
+## Where are the items in creative mode?
+
+In their own **Loyal Companions** tab.
+
 ## Does it work with animals from other mods?
 
 Yes, see [Compatibility and API](Compatibility-and-API).
