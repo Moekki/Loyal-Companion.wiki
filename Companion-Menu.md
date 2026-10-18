@@ -8,7 +8,7 @@ Open it with **J**, the whistle, or **Overview** from any companion screen.
 
 - **Team** – one card per team slot with portrait, name, level, rarity and state, and buttons for what you can do right now: **Menu**, **Recall** and **Store** for a companion that is out, **Summon** and **Archive** for a stored one. Click a card to select that companion.
 - **Archive** – every archived companion as a small icon. Hover for details, click to select it, then move it into a team slot or release it. More pages appear when it holds many companions.
-- **Recall all**, **Store all**, **HUD & Theme**, **Close**.
+- **Recall all**, **Store all**, **HUD & Theme** (the [HUD editor](HUD#the-hud-editor)), **Close**.
 
 See [Team and Archive](Team-and-Archive) for what each action does.
 

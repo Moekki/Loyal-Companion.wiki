@@ -37,12 +37,4 @@ The HUD shows every companion that is out: portrait, name, level, XP, health and
 
 <img src="images/screens/hud.png" width="480" alt="The companion HUD">
 
-Change it under **HUD & Theme** in the overview:
-
-- **HUD: shown / hidden**
-- **Position**: six anchors (left, top left, top right, right, bottom left, bottom right) plus fine offset with the arrows; ◎ resets the offset.
-- **Compact**: a slim bar per companion instead of the full card.
-- **All companions**: show every companion that is out, or only the selected one.
-- **Theme**: Blue, Red, Green, Purple, Amber or Slate. The theme colors every companion screen, too.
-
-These are your personal settings, saved in `config/loyalcompanions-client.json`, and they work on every server. The HUD hides together with the rest of the HUD when you press F1.
+Style, frame, colors, size and position are changed under **HUD & Theme** in the overview, and the HUD can be dragged with the mouse. Everything about it is on its own page: [HUD](HUD).

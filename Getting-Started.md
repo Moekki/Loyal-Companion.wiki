@@ -4,7 +4,7 @@
 
 1. Craft a **Capture Charm** <img src="images/items/companion_charm.png" width="16" alt="Capture Charm"> ([recipe](Recipes#capture-charm)): lapis lazuli, gold nuggets and an emerald.
 2. Right-click a friendly animal with it – a wolf, cat, fox, horse, pig, villager or almost any other mob that is not a monster.
-3. The animal is now your companion. It follows you, defends you and shows up in the [HUD](Keys-and-Controls#the-hud) at the top left.
+3. The animal is now your companion. It follows you, defends you and shows up in the [HUD](HUD) at the top left.
 
 Binding rolls two things: a **rarity** (Normal, Rare, Epic or Legendary) and whether the companion is **Enhanced**. Both make it stronger, see [Leveling and Skills](Leveling-and-Skills#rarity).
 

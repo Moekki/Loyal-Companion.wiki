@@ -5,6 +5,7 @@
 - [Installation](Installation)
 - [Keys and Controls](Keys-and-Controls)
 - [Companion Menu](Companion-Menu)
+- [HUD](HUD)
 - [FAQ](FAQ)
 
 **Your companions**

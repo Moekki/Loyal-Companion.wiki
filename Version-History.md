@@ -16,7 +16,7 @@ The biggest update so far. Made for Minecraft 26.3 on Fabric first; the other ve
 - The companion menu has tabs: Overview, Inventory, Ability, Statistics, Settings.
 - The inventory is a real inventory now: drag and drop, shift-click, number keys.
 - Reworked look in the silver and obsidian style, six themes, fits every window size and GUI scale.
-- HUD: shows every companion that is out, six anchor positions, compact mode. HUD and theme are personal client settings now.
+- New [HUD](HUD) with its own editor: Full, Compact and Icons style, ornate, simple or no frame, 50–200 % size, background opacity, vertical or side by side, single parts on or off, its own theme and custom colors for accent, health, XP and names. Eight anchors, drag it anywhere with the mouse. Everything is also in `config/loyalcompanions-client.json`, a personal client setting that works on every server.
 
 **New features**
 - [Command wheel](Behavior-and-Orders#the-command-wheel) (hold **G**): orders for all companions, attack the mob you look at, come here, store all.
