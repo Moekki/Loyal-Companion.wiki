@@ -2,16 +2,31 @@
 
 ## Versions
 
-Loyal Companions 2.0.0 is made for **Minecraft 26.3** on **Fabric** first. Builds for the older Minecraft versions and for Forge and NeoForge follow with the same features.
+Loyal Companions 2.0.0 is available for Fabric, Forge and NeoForge on every supported Minecraft version, all with the same features.
 
-| Loader | Needs |
-|---|---|
-| Fabric | Fabric Loader 0.19.5 or newer, [Fabric API](https://modrinth.com/mod/fabric-api), Java 25 |
+| Minecraft | Fabric | Forge | NeoForge | Java |
+|---|---|---|---|---|
+| 26.3 | Loader 0.19.5+ | 66+ | 26.3.0.1-beta+ | 25 |
+| 26.2 | Loader 0.19.3+ | 65+ | 26.2.0.0+ | 25 |
+| 26.1.2 | Loader 0.19.2+ | 64+ | 26.1.2.0+ | 25 |
+| 1.21.11 | Loader 0.18.1+ | 61+ | 21.11.0+ | 21 |
+| 1.21.1 | Loader 0.16.14+ | 52+ | 21.1.200+ | 21 |
+| 1.20.1 | Loader 0.16.14+ | 47+ | 47.1+ (the 1.20.1 NeoForge, a Forge fork) | 17 |
+
+On Fabric, [Fabric API](https://modrinth.com/mod/fabric-api) is needed as well. Forge and NeoForge need nothing else.
+
+Use the jar built for your loader and Minecraft version.
 
 ## Single player
 
+**Fabric**
 1. Install the Fabric Loader for your Minecraft version.
 2. Put the Loyal Companions jar and Fabric API into your `mods` folder.
+3. Start the game.
+
+**Forge / NeoForge**
+1. Install Forge or NeoForge for your Minecraft version.
+2. Put the Loyal Companions jar for that loader into your `mods` folder.
 3. Start the game.
 
 ## Servers

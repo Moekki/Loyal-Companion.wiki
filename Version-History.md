@@ -2,7 +2,7 @@
 
 ## 2.0.0
 
-The biggest update so far. Made for Minecraft 26.3 on Fabric first; the other versions and Forge and NeoForge follow.
+The biggest update so far. Available for Fabric, Forge and NeoForge on Minecraft 26.3, 26.2, 26.1.2, 1.21.11, 1.21.1 and 1.20.1, with the same features everywhere.
 
 **Team and archive**
 - Up to six team slots (3 by default) and a new [archive](Team-and-Archive#the-archive) with 12 places for companions you do not need right now.
