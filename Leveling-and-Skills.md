@@ -19,10 +19,14 @@ Spend skill points on the Overview tab of the [companion menu](Companion-Menu#ov
 
 | Attribute | Effect |
 |---|---|
-| **Strength** | Damage per hit: 2 + 0.65 per point. |
-| **Defense** | Armor: 0.75 per point, at most 20 from Defense. |
+| **Strength** | Damage per hit: base damage (at least 2) + 0.65 per point. |
+| **Defense** | Armor: natural armor of the mob + 0.75 per point, at most 20 from Defense. |
 | **Attack Speed** | Time between attacks: 1.75 s minus 0.15 s per point, never below 0.5 s (gear can lower it further). |
-| **Vitality** | Max health: 20 + 0.6 per level + 1.5 per point. Food heals 0.5 more per point. |
+| **Vitality** | Max health: base health (at least 20) + 0.6 per level + 1.5 per point. Food heals 0.5 more per point. |
+
+Base health and base damage are the natural values of the mob when those are higher than the minimum, so a big mob stays strong when you bind it. Both can be changed with `keep_natural_stats` and `minimum_base_health` in the [Configuration](Configuration#stats-and-size).
+
+When something raises the maximum health, such as gear, skill points or a level-up, the current health rises by the same amount.
 
 Movement speed also grows a little with every level.
 
@@ -43,7 +47,7 @@ Rare and better companions shimmer in their color.
 
 ## Enhanced companions
 
-With a 10 % chance a bound companion is **Enhanced**. Enhanced companions are a bit smaller and unlock **nine bonus inventory slots** at level 20.
+With a 10 % chance a bound companion is **Enhanced**. Enhanced companions are a bit smaller and unlock **nine bonus inventory slots** at level 20. The size of all companions can be set in the [Configuration](Configuration#stats-and-size).
 
 ## Candies
 

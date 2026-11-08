@@ -35,6 +35,17 @@ The JSON files (`loyalcompanions-client.json`, `loyalcompanions-update.json`) ca
 | `respec_item` | `minecraft:diamond` | Item that resetting skill points costs. Leave empty to make it free. |
 | `respec_item_count` | `1` | How many of that item. 0 makes it free. |
 
+## Stats and size
+
+| Setting | Default | What it does |
+|---|---|---|
+| `keep_natural_stats` | `true` | A mob that is naturally stronger than the base values keeps its own health, damage and armor as the starting point. `false`: every companion starts from the same base values. |
+| `minimum_base_health` | `20` | Health every companion starts with at least, before levels, skill points and gear, 1 to 1024. With `keep_natural_stats=true`, `1` lets small animals keep their natural health. |
+| `companion_scale` | `0.8` | Size of a companion compared to the natural size of the mob, 0.25 to 2.0. `1.0` keeps the natural size. Not on Minecraft 1.20.1. |
+| `enhanced_companion_scale` | `0.6` | The same for [Enhanced](Leveling-and-Skills#enhanced-companions) companions. Not on Minecraft 1.20.1. |
+
+Minecraft 1.20.1 has no size attribute, so companions keep their normal size there.
+
 ## Candies
 
 | Setting | Default | What it does |
@@ -53,6 +64,7 @@ The JSON files (`loyalcompanions-client.json`, `loyalcompanions-update.json`) ca
 |---|---|---|
 | `protect_mode_radius` | `10` | Blocks around you in which Protect attacks monsters, 4 to 64. |
 | `aggressive_mode_radius` | `16` | Blocks around the companion in which the hunt behaviors look for targets, 4 to 64. |
+| `bleeding_enabled` | `true` | `false`: companions never bleed or get infected, and running injuries end. Bandages still heal. |
 | `companion_revive_enabled` | `true` | A companion that falls leaves a Companion Totem. `false`: it is lost. |
 | `companion_heart_drop_chance` | `0.4` | Chance that an Iron Golem drops a Companion Heart. |
 | `item_pickup_enabled` | `true` | Allows companions to collect items. |

@@ -1,5 +1,23 @@
 # Version History
 
+## 2.0.1
+
+A patch based on player feedback.
+
+**New**
+- Bleeding and infection can be switched off with `bleeding_enabled`.
+- The size of companions can be set with `companion_scale` and `enhanced_companion_scale` (not on Minecraft 1.20.1, which has no size attribute).
+- `keep_natural_stats` and `minimum_base_health` control the health, damage and armor companions start from. See [Configuration](Configuration#stats-and-size).
+
+**Changes**
+- Mobs that are naturally stronger than the base values keep their own health, damage and armor. This also makes some vanilla companions stronger, such as wolves, horses and iron golems. `keep_natural_stats=false` brings the old balance back.
+- The **G** key is now called **Open Command Wheel (hold)**, and the wheel shows its key and where to change it.
+
+**Fixes**
+- Binding a strong mob, for example from another mod, could drop it to about 20 health.
+- Mobs that reset their own attributes after spawning or while loading lost their companion values. They now get them back within two seconds, and summoning restores the health they were stored with.
+- New gear, skill points and level-ups raised the maximum health but left the extra health empty.
+
 ## 2.0.0
 
 The biggest update so far. Available for Fabric, Forge and NeoForge on Minecraft 26.3, 26.2, 26.1.2, 1.21.11, 1.21.1 and 1.20.1, with the same features everywhere.

@@ -16,6 +16,8 @@ Every hit of 3 damage or more can make a companion bleed (the harder the hit, th
 
 You get a chat message when your companion starts bleeding. The HUD shows a red drop with one to three dots for the tier.
 
+Bleeding and infection can be switched off with `bleeding_enabled` in the [Configuration](Configuration#fighting-and-revival). Bandages still heal then, and a companion can still be wounded.
+
 ## Infection
 
 A wound that bleeds for a long time can get **infected** (green icon). An infection lasts a minute, deals 0.5 damage every 6 seconds and halves the healing of bandages.

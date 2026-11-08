@@ -8,7 +8,7 @@
 | **V** | Open the inventory of your selected companion. |
 | **G** (hold) | Open the [command wheel](Behavior-and-Orders#the-command-wheel). Point at an order and let go. |
 
-All keys can be changed under *Options → Controls → Key Binds → Loyal Companions*. The command wheel can also be put on a mouse button.
+All keys can be changed under *Options → Controls → Key Binds → Loyal Companions*. The **G** key is listed there as **Open Command Wheel (hold)**. The command wheel can also be put on a mouse button, and it shows its current key at the bottom.
 
 ## Mouse
 

@@ -40,6 +40,18 @@ They are personal client settings now (`config/loyalcompanions-client.json`). Se
 
 Visible armor is drawn on vanilla animals only. Companions from other mods get all the stats and effects of their gear, just without the look. See [Visible armor](Inventory-and-Equipment#visible-armor).
 
+## Can I switch off bleeding?
+
+Yes. Set `bleeding_enabled=false` in the [Configuration](Configuration#fighting-and-revival). Companions then neither bleed nor get infected.
+
+## The G key clashes with another mod. Can I change it?
+
+Yes. It is listed as **Open Command Wheel (hold)** under *Options → Controls → Key Binds → Loyal Companions*.
+
+## Why did my companion get smaller?
+
+Companions are 80 % of their natural size, Enhanced ones 60 %. Set `companion_scale` and `enhanced_companion_scale` to `1.0` in the [Configuration](Configuration#stats-and-size) to keep the natural size. Minecraft 1.20.1 has no size attribute, so companions keep their normal size there.
+
 ## Where are the items in creative mode?
 
 In their own **Loyal Companions** tab.

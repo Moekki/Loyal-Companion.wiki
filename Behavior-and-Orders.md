@@ -29,7 +29,7 @@ Both distances and the water rule are per companion, on the Settings tab of the 
 
 <img src="images/screens/wheel.png" width="480" alt="The command wheel">
 
-Hold **G**, move the mouse towards an order and let go – or click it. The order goes to **every companion that is out**.
+Hold **G**, move the mouse towards an order and let go – or click it. The order goes to **every companion that is out**. The key can be changed, see [Keys and Controls](Keys-and-Controls).
 
 | Order | What it does |
 |---|---|
