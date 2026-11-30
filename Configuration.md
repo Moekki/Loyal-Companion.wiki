@@ -9,7 +9,7 @@
 | `config/loyalcompanions-client.json` | Every player | Personal HUD and theme settings, changed in game under **HUD & Theme**. Every setting is listed on the [HUD](HUD#config-file) page. |
 | `config/loyalcompanions-update.json` | Servers and single player | The update check: whether players are told about a new version when they join. |
 
-The properties files are created with all defaults on the first start. Every setting is explained in the file itself, grouped like on this page, with its range and default. Changes need a restart. Chances are written from `0.0` (never) to `1.0` (always). Invalid values fall back to the default, values outside the range are clamped.
+The properties files are created with all defaults on the first start. Every setting is explained in the file itself, grouped like on this page, with its range and default. Operators and the host of a single player or LAN world can also change every setting in game: open the companion overview (**J**) and click **Server**. Changes made there are checked, written to the file and take effect at once (the two chest loot settings after `/reload`). Changes made in the file itself need a restart. Chances are written from `0.0` (never) to `1.0` (always). Invalid values fall back to the default, values outside the range are clamped.
 
 The JSON files (`loyalcompanions-client.json`, `loyalcompanions-update.json`) cannot hold comments; each starts with a `_help` entry that explains its settings.
 
@@ -17,8 +17,8 @@ The JSON files (`loyalcompanions-client.json`, `loyalcompanions-update.json`) ca
 
 | Setting | Default | What it does |
 |---|---|---|
-| `max_companions_per_player` | `3` | Team slots per player, 1 to 6. |
-| `max_active_companions` | `1` | How many team companions may be out at the same time, 1 to 6 (never more than the team slots). |
+| `max_companions_per_player` | `3` | Team slots per player, 1 to 20. |
+| `max_active_companions` | `1` | How many team companions may be out at the same time, 1 to 20 (never more than the team slots). |
 | `archive_size` | `12` | Places in each player's archive, 0 to 54. 0 switches the archive off. |
 
 ## Leveling
@@ -77,6 +77,7 @@ By default every mob that is not a monster can become a companion.
 |---|---|---|
 | `companion_entity_whitelist` | empty | Comma separated mob ids that can always be bound, even monsters, e.g. `minecraft:zombie_horse,minecraft:skeleton`. |
 | `companion_entity_blacklist` | empty | Comma separated mob ids that can never be bound, e.g. `minecraft:villager`. |
+| `native_controls_mobs` | empty | Comma separated mob ids that start with **Own controls** when they are bound, see [Compatibility](Compatibility-and-API#animals-from-other-mods). `modid:*` covers every mob of a mod, e.g. `examplemod:*`. |
 
 ## Food overrides
 

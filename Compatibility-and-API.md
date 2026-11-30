@@ -4,6 +4,10 @@
 
 Every mob from another mod that is not a monster can be bound, and it keeps all of its own data when it is stored, archived or packed. It gets the **Loyal Heart** ability unless the mod says otherwise. Server owners can allow or forbid single mobs and set their food, see [Configuration](Configuration#which-mobs-can-be-bound).
 
+The mob keeps the health, armor and damage its own mod gives it; companion levels, skill points and gear are added on top.
+
+Many modded mobs have their own menus, inventories and follow/sit commands. Switch on **Own controls** in the Settings tab of the companion menu (or for whole mods with `native_controls_mobs`), and sneak + right click goes to the mob again. The companion then does not steer the mob, but levels, skills, abilities and the HUD keep working, and the companion menu opens with **J**.
+
 ## PartyLink
 
 With **PartyLink** installed, companions never fight party members or the companions of party members, and companion attacks on players follow PartyLink's friendly fire setting.

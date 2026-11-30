@@ -52,4 +52,5 @@ Mobs defeated, damage dealt and taken, distance travelled, days together, how of
 | **Teleport** | Off: it only walks and never teleports. |
 | **Into water** | Whether teleporting may put it into water. It never lands in lava, in walls or in the air. |
 | **Collect items** | Picks up items around it into its inventory, see [Inventory and Equipment](Inventory-and-Equipment#collecting-items). |
+| **Own controls** | For mobs from other mods with their own menus. On: sneak + right click, the mob's own inventory and its own follow/sit commands work as in its mod, and the companion does not steer it. Open the companion menu with **J** instead. |
 | **Reset skill points** | Gives back every spent skill point. Costs one diamond by default (configurable, free in creative). Click twice to confirm. |

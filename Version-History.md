@@ -1,5 +1,20 @@
 # Version History
 
+## 2.1.0
+
+Based on player feedback.
+
+**New**
+- Up to **20** team slots and up to 20 companions out at once (`max_companions_per_player`, `max_active_companions`).
+- The overview scrolls: team and archive share one list, so the archive stays reachable with a big team. The archive shows all companions at once.
+- **Server settings in game** for operators and the single player host: **Server** button in the overview. See [Configuration](Configuration).
+- **Own controls** per companion for mobs from other mods with their own menus, and `native_controls_mobs` to switch it on for whole mods. See [Compatibility](Compatibility-and-API#animals-from-other-mods).
+- Twelve new languages: Spanish, French, Italian, Brazilian Portuguese, Polish, Turkish, Russian, Ukrainian, Simplified and Traditional Chinese, Japanese and Korean, plus regional variants.
+
+**Fixes**
+- Mobs whose own mod sets their health (for example humanoid dragons) dropped back to 20 health. Companion health, armor, toughness and damage are now added on top of the mob's own values. Companions from 2.0 get their own values back once.
+- Chinese and Japanese text wraps cleanly in the menus.
+
 ## 2.0.1
 
 A patch based on player feedback.

@@ -8,7 +8,7 @@ The new companion goes to the first free **team slot**. If the team is full, it 
 
 ## Team slots
 
-Your team has **3 slots** by default (up to 6, configurable). Each slot is in one of these states:
+Your team has **3 slots** by default (up to 20, configurable). Each slot is in one of these states:
 
 | State | Meaning |
 |---|---|
@@ -41,6 +41,7 @@ The archive holds companions you do not need in your team right now – **12 pla
 
 - **Archive** on a stored or active team card moves that companion into the archive.
 - Click a companion in the archive, then **To slot X** moves it into your selected team slot. If that slot already holds a stored companion, the two swap places.
+- With a big team the overview scrolls: team and archive share one list, scroll with the mouse wheel or drag the bar on the right.
 - **Release** removes it for good. This needs a **Companion Release Token** in your inventory and a second click to confirm.
 
 ## Releasing a companion

@@ -10,7 +10,7 @@ Press **Store** or **Archive** in the overview. Both work from any distance. To 
 
 ## Why can I only have one companion out?
 
-That is the default of `max_active_companions`. The server owner can raise it to six. You can still keep up to three companions in your team (six with `max_companions_per_player`) and many more in the archive.
+That is the default of `max_active_companions`. The server owner can raise it to twenty, also in game with the **Server** button in the overview. You can still keep up to three companions in your team (twenty with `max_companions_per_player`) and many more in the archive.
 
 ## Can I open the menu without the whistle?
 
